@@ -98,3 +98,7 @@ msgstr "Omitir y iniciar"
 msgctxt "wizard_button:timesheet.line.start_work,choose_action,end:"
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgctxt "model:timesheet.line.start_work.choose_action,string:"
+msgid "Timesheet Line Start Work Choose Action"
+msgstr "Iniciar el trabajo - Elegir una acción"

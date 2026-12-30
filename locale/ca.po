@@ -31,7 +31,7 @@ msgstr "Inici"
 
 msgctxt "field:timesheet.line.start_work.choose_action,opened_lines:"
 msgid "Opened Lines"
-msgstr "Linies obertes"
+msgstr "Línies obertes"
 
 msgctxt "field:timesheet.line.start_work.choose_action,opened_tasks:"
 msgid "Opened Tasks"
@@ -98,3 +98,7 @@ msgstr "Descarta i inicia"
 msgctxt "wizard_button:timesheet.line.start_work,choose_action,end:"
 msgid "Cancel"
 msgstr "Cancel·la"
+
+msgctxt "model:timesheet.line.start_work.choose_action,string:"
+msgid "Timesheet Line Start Work Choose Action"
+msgstr "Inicia el treball - Tria una acció"
